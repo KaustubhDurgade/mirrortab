@@ -1,0 +1,14 @@
+source,used_for,retrieved
+https://www.cccco.edu data snapshot (via web search),116 colleges / 73 districts incl. Calbright,2026-12-16
+https://assist.org (API via headless browser),116 CCC records; UC Davis CSE 2026-27 agreements for 115; ECS 36A/B/C & MAT 21A articulation,2026-12-16
+https://search.cvc.edu,"section-level live seats, instructors, format, dates (99 colleges returned results)",2026-12-16
+https://foothill.edu/schedule/,"official Foothill Winter 2027 seats, waitlists, exam footnotes",2026-12-16
+https://ssb-prod.ec.cccd.edu/PROD/pw_pub_sched.p_search,Coastline/OCC/GWC official schedules,2026-12-16
+https://www.ratemyprofessors.com (web-search snippets only),instructor ratings,2026-12-16
+https://www.elcamino.edu/academics/dual-enrollment/index.php,ECC dual-enrollment rules,2026-12-16
+https://www.norcocollege.edu/academicaffairs/ep/hse/concurrent.html,Norco deadlines/limits,2026-12-16
+https://www.compton.edu/steps-to-enrollment/index.aspx,Compton process/unit caps,2026-12-16
+https://catalog.foothill.edu/course-outlines/C-S-2A/,CS 2A outline,2026-12-16
+deanza.edu,BLOCKED: Cloudflare 403 - Source inaccessible,2026-12-16
+reddit.com,BLOCKED: 403 - not searched,2026-12-16
+ratemyprofessors.com/graphql,direct API query blocked by sandbox policy - not used,2026-12-16

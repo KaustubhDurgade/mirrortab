@@ -1,0 +1,4 @@
+rank,combo,individual_35,workload_gpa_25,transfer_timeline_20,concurrent_feasibility_10,cost_5,flexibility_5,raw_total,est_enrollment_probability,feasibility_adjusted,enrollable_now,note
+1,El Camino MATH 190 s0913 + Foothill CS 2A s31144,18.5,11,15,6,3,2,55.5,0.8 (subjective),44.4,YES (ECC paperwork by Jan 3),only fully open pair; weak calc instructor (RMP 2.7); Foothill on-campus exam; two districts
+2,El Camino MATH 190 s0913 + De Anza CIS 22A s32693 Stoykov (waitlist) [register Foothill CS 2A as safety],20.1,11,16,4,3,3,57.1,0.3 (subjective),17.1,Calc yes / CS only if waitlist clears,upgrade path of #1; De Anza waitlist size unverifiable (site blocked)
+3,Compton MATH 190 s10148 Skorka (waitlist) + De Anza CIS 22A s32693 Stoykov (waitlist),21.4,11,17,2,3,3,57.4,0.1 (subjective),5.7,NO - both full,quality ceiling; highest raw score but unlikely to materialize
