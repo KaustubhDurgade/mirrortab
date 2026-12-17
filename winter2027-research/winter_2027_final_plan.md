@@ -67,3 +67,14 @@ Full breakdowns are in `individual_course_scores.csv`.
 - Is the AP Calc AB credit/placement question settled? You are taking AP Calc AB now and Calc I in Winter 2027 covers the same material.
 - Are you willing to take the Foothill on-campus exam? It decides whether CS 2A is eligible.
 - Would you move Calc I to a late-start/spring-semester section (Coalinga, Hartnell) if Winter fails? That pushes Calc II to summer.
+
+## Addendum 2026-12-17 (follow-up pass)
+- **Seats re-pulled from CVC:** no Winter 2027 seat count changed from the 2026-12-16 snapshot (0 sections changed). Nothing new opened.
+- **Series-only colleges rescored:** the Winter-timed Calc I sections there (Santa Ana, Santiago Canyon) are all full, so the rule change does not create a Winter option. It only affects spring-start sections (Citrus MATH 190 from Feb 17, Santa Ana/Santiago Canyon from Feb 8 or later).
+- **Gap colleges checked this pass:**
+  - Santa Rosa JC: MATH 1A is listed for Spring 2027 only, no winter term (https://portal.santarosa.edu/SRWeb/SR_CourseAvailability.aspx?ck=MATH1A).
+  - SMCCCD (Skyline, San Mateo, Cañada): term list shows Spring 2027 only, no winter term (webschedule.smccd.edu).
+  - Chabot and Las Positas: Banner winter term returned 0 MATH sections.
+  - CCSF: site blocks my tools (403). No winter listing found by search.
+  - Southwestern, Mt. San Jacinto, Sierra, Butte, Marin, Monterey Peninsula, Solano, Napa, Sequoias, Redwoods, Palo Verde, Feather River: no winter 2027 calculus listing found by search, which is not proof of absence. Official schedules not retrieved.
+- Conclusion unchanged: no open, high-quality Winter Calc I + C++ pair verified.
